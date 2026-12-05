@@ -582,5 +582,11 @@ function download(name,content,mime){
   const a=document.createElement('a');a.href=u;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(u),3000);
 }
 function showModal(html){$('#modalRoot').innerHTML=`<div class="modal" onclick="if(event.target===this)closeModal()"><div>${html}</div></div>`;}
-
-[Showing lines 1-584 of 593 (50.0KB limit). Use offset=585 to continue.]
+function closeModal(){$('#modalRoot').innerHTML='';}
+let state={view:'guest',tab:'dash'};
+function render(){$('#app').innerHTML=state.view==='guest'?guestView():hostView();}
+load();
+render();
+</script>
+</body>
+</html>
