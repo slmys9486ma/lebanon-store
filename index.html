@@ -8,6 +8,7 @@
 <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 <style>
   *{font-family:'Tajawal',system-ui,sans-serif}
   body{background:#f4efec;color:#251f21}
@@ -581,11 +582,5 @@ function download(name,content,mime){
   const a=document.createElement('a');a.href=u;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(u),3000);
 }
 function showModal(html){$('#modalRoot').innerHTML=`<div class="modal" onclick="if(event.target===this)closeModal()"><div>${html}</div></div>`;}
-function closeModal(){$('#modalRoot').innerHTML='';}
-let state={view:'guest',tab:'dash'};
-function render(){$('#app').innerHTML=state.view==='guest'?guestView():hostView();}
-load();
-render();
-</script>
-</body>
-</html>
+
+[Showing lines 1-584 of 593 (50.0KB limit). Use offset=585 to continue.]
